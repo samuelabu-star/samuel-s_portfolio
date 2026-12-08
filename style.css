@@ -198,3 +198,45 @@ button { font: inherit; }
   .footer-inner { min-height: 100px; flex-wrap: wrap; padding-top: 20px; padding-bottom: 20px; }.footer-inner > p { order: 3; width: 100%; margin: 0; }.footer-bottom { gap: 12px; flex-wrap: wrap; padding: 14px 0; font-size: 7px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+
+
+/* Healthcare Dashboard Image Gallery */
+.dashboard-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.dashboard-item {
+    background: #10243b;
+    border: 1px solid rgba(179, 208, 229, .15);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform .3s ease;
+}
+
+.dashboard-item:hover {
+    transform: translateY(-5px);
+}
+
+.dashboard-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.dashboard-item h3 {
+    padding: 15px;
+    margin: 0;
+    color: #f3f7fb;
+    font-size: 16px;
+}
+
+@media (max-width: 680px) {
+    .dashboard-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
